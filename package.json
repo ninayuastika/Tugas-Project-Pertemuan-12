@@ -1,0 +1,13 @@
+{
+  "name": "artikel-kampus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplikasi artikel kampus: Supabase (PostgreSQL) + Vercel Serverless Functions",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
